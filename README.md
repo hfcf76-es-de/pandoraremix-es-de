@@ -10,10 +10,13 @@ featuring extra layout and features for ES-DE.
 
 
 - `Theme Variants`:
+  
 Default:
+
 The layout of the Pandora's Box 4 frontend
 
-Carousel 2:
+Immersive:
+
 The Pandora's Box 4 frontend layout, but with an immersive video preview in the systems view.
 
 - `Theme Color Schemes:`
