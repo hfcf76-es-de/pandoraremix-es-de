@@ -1,0 +1,15 @@
+<theme>
+
+   <colorScheme name="color-blue">
+        <variables>
+            <folderColor>blue</folderColor>
+        </variables>
+   </colorScheme>
+ 
+   <colorScheme name="color-green">
+        <variables>
+             <folderColor>green</folderColor>
+        </variables>
+   </colorScheme>
+
+</theme>

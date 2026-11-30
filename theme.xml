@@ -1,0 +1,36 @@
+<theme>
+
+    <variables>
+        <rootpath>./</rootpath>
+    </variables>
+
+    <include>${rootpath}/navigationsounds.xml</include>
+
+    <include>${rootpath}/_inc/systems/metadata-global/_default.xml</include>
+    <include>${rootpath}/_inc/systems/metadata-global/${system.theme}.xml</include>
+
+    <include>${rootpath}/colors.xml</include>
+
+     <view name="system">
+           <gameselector name="video-selector">
+                <selection>random</selection>
+           </gameselector>
+     </view>
+
+    <variant name="pandora-hd">
+        <include>${rootpath}/pandora-hd_19.5-9.xml</include>
+        <include>${rootpath}/pandora-hd_16-9.xml</include>
+        <include>${rootpath}/pandora-hd_16-10.xml</include>
+        <include>${rootpath}/pandora-hd_4-3.xml</include>
+    </variant>
+
+    <variant name="pandora-immersive">
+        <include>${rootpath}/pandora-immersive_19.5-9.xml</include>
+        <include>${rootpath}/pandora-immersive_16-9.xml</include>
+        <include>${rootpath}/pandora-immersive_16-10.xml</include>
+        <include>${rootpath}/pandora-immersive_4-3.xml</include>
+    </variant>
+
+</theme>
+
+

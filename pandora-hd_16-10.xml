@@ -1,0 +1,369 @@
+<theme> 
+
+       <aspectRatio name="16:10">
+
+         <view name="system, gamelist">
+
+            <image name="main-background">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <cropSize>1 1</cropSize>
+                <path>${rootpath}/_inc/assets/background.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+             </image>
+
+        </view>
+
+        <view name="system">
+            
+            <image name="top-under">
+                <pos>0.5 -0.015</pos>
+                <origin>0.5 0</origin>
+                <maxSize>1 1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/top_under.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>10</zIndex>
+             </image> 
+
+            <text name="system-description">
+                <pos>0.5 0.056</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.8 0</size>
+                <text>${systemDescription}</text>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <containerScrollSpeed>1</containerScrollSpeed>
+                <containerStartDelay>3</containerStartDelay>
+                <fontSize>0.03</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <color>FAFAFA</color>
+                <zIndex>15</zIndex>
+           </text>
+
+             <image name="top-background">
+                <pos>0.5 0</pos>
+                <origin>0.5 0</origin>
+                <maxSize>1 1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/top.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>20</zIndex>
+             </image> 
+
+            <image name="consoles">
+                <pos>0.5 0.4</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.5 0.45</maxSize>
+                <path>${rootpath}/_inc/systems/consoles/${system.theme}.webp</path>
+                <default>${rootpath}/_inc/systems/consoles/custom-collections.webp</default>
+                <interpolation>linear</interpolation>
+                <scrollFadeIn>true</scrollFadeIn>
+                <zIndex>25</zIndex>
+             </image>      
+        
+             <carousel name="system-carousel">
+                <pos>0.5 0.5</pos>
+                <size>1 1</size>
+                <origin>0.5 0.5</origin>
+                <type>horizontal</type>
+                <staticImage>${rootpath}/_inc/systems/logos/${system.theme}.svg</staticImage>
+                <defaultImage>${rootpath}/_inc/systems/logos/custom-collections.svg</defaultImage>
+                <imageColor>FFE600</imageColor>
+                <imageColorEnd>FF1A00</imageColorEnd>
+                <imageGradientType>vertical</imageGradientType>
+                <itemSize>0.15 0.1</itemSize>
+                <itemScale>1.85</itemScale>
+                <maxItemCount>3</maxItemCount>
+                <imageInterpolation>linear</imageInterpolation>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>DDDDDD</textColor>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Bold.ttf</fontPath>
+                <letterCase>capitalize</letterCase>
+                <lineSpacing>1</lineSpacing>
+                <unfocusedItemOpacity>0.80</unfocusedItemOpacity>
+                <unfocusedItemDimming>0.80</unfocusedItemDimming>
+                <zIndex>30</zIndex>
+             </carousel>
+
+            <image name="left-arrow">
+                <pos>0.05 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.1 0.1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/arrow_left.webp</path>
+                <scrollFadeIn>true</scrollFadeIn>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image> 
+
+            <image name="right-arrow">
+                <pos>0.95 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.1 0.1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/arrow_right.webp</path>
+                <scrollFadeIn>true</scrollFadeIn>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image> 
+
+            <image name="bottom-under">
+                <pos>0.5 0.808</pos>
+                <origin>0.5 1</origin>
+                <maxSize>1 1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/bottom_under.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+             </image> 
+
+             <image name="bottom">
+                <pos>0.5 1</pos>
+                <origin>0.5 1</origin>
+                <maxSize>1 1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/bottom.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>45</zIndex>
+             </image> 
+
+            <image name="video-background">
+                <pos>0.5 0.99</pos>
+                <origin>0.5 1</origin>
+                <maxSize>0.45 0.45</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/system_videobg.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>50</zIndex>
+             </image> 
+
+            <video name="system-video">
+                <pos>0.5 0.863</pos>
+                <size>0.385 0.155</size>
+                <origin>0.5 0.5</origin>
+                <imageType>screenshot</imageType>
+                <delay>0</delay>
+                <interpolation>linear</interpolation>
+                <zIndex>55</zIndex>
+            </video>
+
+             <image name="video-overlay">
+                <pos>0.5 0.99</pos>
+                <origin>0.5 1</origin>
+                <maxSize>0.45 0.45</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/video_overlay.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>60</zIndex>
+             </image> 
+
+            <text name="game-count">
+                <pos>0.5 0.684</pos>
+                <origin>0.5 0</origin>
+                <size>1 0</size>
+                <systemdata>gamecountGames</systemdata>
+                <fontSize>0.03</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Bold.ttf</fontPath>
+                <letterCase>uppercase</letterCase>
+                <lineSpacing>1</lineSpacing>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>EEEEEE</color>
+                <zIndex>65</zIndex>
+            </text>
+
+            <clock name="clock">
+                <origin>0 1</origin>
+                <pos>0.01 0.99</pos>
+                <size>0.5 0</size>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <fontSize>0.036</fontSize>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>DDDDDD</color>
+            </clock>
+
+             <systemstatus name="system-status">
+                <origin>1 1</origin>
+                <pos>0.99 0.99</pos>
+                <entrySpacing>0.001</entrySpacing>
+                <textRelativeScale>1</textRelativeScale>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <color>DDDDDD</color>
+            </systemstatus>
+
+            <helpsystem name="help">
+                <pos>0.5 0.006</pos>
+                <origin>0.5 0</origin>
+                <textColor>DDDDDD</textColor>
+                <iconColor>DDDDDD</iconColor>
+                <fontSize>0.022</fontSize>
+                <letterCase>uppercase</letterCase>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Bold.ttf</fontPath>
+                <iconTextSpacing>0.003</iconTextSpacing>
+                <originDimmed>0.5 0</originDimmed>
+                <posDimmed>0.5 0.006</posDimmed>
+            </helpsystem>
+
+        </view>
+
+        <view name="gamelist">
+
+              <image name="pandora-background">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>1 1</maxSize>
+                <path>${rootpath}/_inc/assets/${folderColor}/pandorabg.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>10</zIndex>
+             </image>
+
+             <gamelistinfo name="gamelist-info">
+                <pos>0.521 0.112</pos>
+                <origin>0 0.5</origin>
+                <size>w 0</size>
+                <fontSize>0.041</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>DDDDDD</color>
+                <zIndex>15</zIndex>
+            </gamelistinfo>
+
+            <carousel name="game-carousel">
+                <pos>0.041 0.545</pos>
+                <origin>0 0.5</origin>
+                <size>0.275 0.61</size>
+                <type>vertical</type>
+                <imageType>none</imageType>
+                <maxItemCount>9</maxItemCount>
+                <itemSize>0.275 0</itemSize>
+                <itemScale>1</itemScale>
+                <itemHorizontalAlignment>left</itemHorizontalAlignment>
+                <imageInterpolation>linear</imageInterpolation>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>CCCCCC</textColor>
+                <textSelectedColor>FFFF00</textSelectedColor>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <fontSize>0.038</fontSize>
+                <letterCase>uppercase</letterCase>
+                <textRelativeScale>1</textRelativeScale>
+                <textHorizontalScrolling>true</textHorizontalScrolling>
+                <lineSpacing>1.5</lineSpacing>
+                <unfocusedItemOpacity>1</unfocusedItemOpacity>
+                <unfocusedItemDimming>1</unfocusedItemDimming>
+                <zIndex>20</zIndex>
+              </carousel>
+
+             <image name="selector">
+                <pos>0.0305 0.545</pos>
+                <origin>0 0.5</origin>
+                <size>0.303 0.085</size>
+                <path>${rootpath}/_inc/assets/${folderColor}/selector.webp</path>
+                <scrollFadeIn>true</scrollFadeIn>
+                <interpolation>linear</interpolation>
+                <zIndex>25</zIndex>
+             </image> 
+
+            <image name="system-logo">
+                <pos>0.173 0.144</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.215 0.101</maxSize>
+                <path>${rootpath}/_inc/systems/logos/${system.theme}.svg</path>
+                <default>${rootpath}/_inc/systems/logos/custom-collections.svg</default>
+                <color>FFE600</color>
+                <colorEnd>FF1A00</colorEnd>
+                <gradientType>vertical</gradientType>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+            </image> 
+
+            <video name="game-video">
+                <pos>0.572 0.431</pos>
+                <size>0.325 0.398</size>
+                <origin>0.5 0.5</origin>
+                <imageType>screenshot</imageType>
+                <interpolation>linear</interpolation>
+                <videoCornerRadius>0.005</videoCornerRadius>
+                <imageCornerRadius>0.005</imageCornerRadius>
+                <delay>0</delay>
+                <zIndex>30</zIndex>
+            </video>     
+
+             <image name="game-cover">
+                <pos>0.74 0.234</pos>
+                <origin>0 0</origin>
+                <maxSize>0.203 0.396</maxSize>
+                <imageType>cover</imageType>
+                <default>${rootpath}/_inc/assets/default_cover.webp</default>
+                <scrollFadeIn>true</scrollFadeIn>
+                <interpolation>linear</interpolation>
+                <cornerRadius>0.005</cornerRadius>
+                <zIndex>30</zIndex>
+             </image> 
+
+            <text name="game-description">
+                <origin>0.5 0.5</origin>
+                <pos>0.678 0.78</pos>
+                <size>0.497 0.16</size>
+                <metadata>description</metadata>
+                <container>true</container>
+                <containerType>vertical</containerType>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>center</verticalAlignment>
+                <lineSpacing>0.8</lineSpacing>
+                <containerScrollSpeed>1</containerScrollSpeed>
+                <containerStartDelay>3</containerStartDelay>
+                <fontSize>0.03</fontSize>
+                <lineSpacing>1.05</lineSpacing>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <color>FFFFFF</color>
+                <zIndex>35</zIndex>
+              </text>
+
+             <badges name="favorite-badge">
+                <pos>0.701 0.139</pos>
+                <origin>0.5 0</origin>
+                <size>0.45 0.45</size>
+                <horizontalAlignment>center</horizontalAlignment>
+                <slots>favorite</slots>
+                <customBadgeIcon badge="favorite">${rootpath}/_inc/assets/${folderColor}/favorites.webp</customBadgeIcon>
+                <badgeIconColor>FFFFFF</badgeIconColor> 
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </badges>
+
+             <clock name="clock">
+                <pos>0.868 0.113</pos>
+                <origin>0 0.5</origin>
+                <size>0.5 0</size>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <fontSize>0.041</fontSize>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>DDDDDD</color>
+            </clock>
+
+            <systemstatus name="system-status">
+                <origin>0 0</origin>
+                <pos>0.01 0.01</pos>
+                <entrySpacing>0.001</entrySpacing>
+                <textRelativeScale>1</textRelativeScale>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Regular.ttf</fontPath>
+                <color>DDDDDD</color>
+            </systemstatus>
+
+            <helpsystem name="help">
+                <pos>0.5 0.985</pos>
+                <origin>0.5 1</origin>
+                <textColor>FFFFFF</textColor>
+                <iconColor>FFFFFF</iconColor>
+                <fontSize>0.022</fontSize>
+                <letterCase>uppercase</letterCase>
+                <fontPath>${rootpath}/_inc/fonts/Zekton-Bold.ttf</fontPath>
+                <iconTextSpacing>0.003</iconTextSpacing>
+                <originDimmed>0.5 1</originDimmed>
+                <posDimmed>0.5 0.985</posDimmed>
+            </helpsystem>
+
+        </view>
+
+     </aspectRatio>
+
+</theme>
+
