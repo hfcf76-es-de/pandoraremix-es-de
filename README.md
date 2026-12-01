@@ -1,3 +1,5 @@
+![description](https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/padora-es.svg)
+
 # Pandora's Box (ES Remix) (https://github.com/hfcf76-es-de), theme for [ES-DE](https://es-de.org/)
 
 Pandoras's Box (ES Remix) is a theme based/ported from the original theme Pandora's Box HD created by "Ryuuji" for the [RetroFE](http://retrofe.nl/) frontend, 
