@@ -7,7 +7,7 @@
 
 ## Configuration Options
 
-- `Theme Aspect Ratios`: 16:9, 16:10, 19.5:10 and 4:3
+- `Theme Aspect Ratios`: 16:9, 16:10, 19.5:9 and 4:3
 
 - `Theme Color Schemes:`
 
